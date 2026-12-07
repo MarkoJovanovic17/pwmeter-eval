@@ -1,0 +1,9 @@
+[project]
+name = "pwmeter-eval"
+version = "1.0.0"
+description = "Evaluating password strength meters against simulated guessing attackers (human, random and LLM-generated passwords)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

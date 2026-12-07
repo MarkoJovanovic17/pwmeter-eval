@@ -1,0 +1,17 @@
+{
+  "A1": {
+    "candidates": 14344391,
+    "seconds": 4.581021308898926,
+    "searched": 1934,
+    "found": 1
+  },
+  "A2a": {
+    "candidates": 1104517568,
+    "seconds": 95.3630256652832,
+    "rate_per_s": 11582241.233376661,
+    "rule": "best64.rule",
+    "wordlist": "rockyou_full.txt",
+    "searched": 1934,
+    "found": 3
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "A1": {
+    "candidates": 14344391,
+    "seconds": 2.4781391620635986,
+    "searched": 125836,
+    "found": 27664
+  },
+  "A2a": {
+    "candidates": 1104517568,
+    "seconds": 136.17303919792175,
+    "rate_per_s": 8111132.530387535,
+    "rule": "best64.rule",
+    "wordlist": "rockyou_full.txt",
+    "searched": 125836,
+    "found": 38456
+  },
+  "A2b": {
+    "candidates": 9908639587,
+    "seconds": 1279.8421423435211,
+    "rate_per_s": 7742079.479314748,
+    "rule": "dive.rule",
+    "wordlist": "rockyou_top1e5.txt",
+    "searched": 125836,
+    "found": 36465
+  }
+}

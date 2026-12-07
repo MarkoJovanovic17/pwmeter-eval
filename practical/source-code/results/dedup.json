@@ -1,0 +1,12 @@
+{
+  "prefix_candidates": 50000000,
+  "prefix_unique": 22293879,
+  "unique_share": 0.44587758,
+  "targets_in_prefix": 5791,
+  "raw_over_dedup_ratio": {
+    "median": 1.9140466177806894,
+    "p90": 2.1970229972923994,
+    "max": 2.294965555898455,
+    "mean_log10": 0.259007352478981
+  }
+}

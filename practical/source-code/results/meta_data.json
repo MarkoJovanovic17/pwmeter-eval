@@ -1,0 +1,16 @@
+{
+  "H": {
+    "unique_before": 184388,
+    "accounts_before": 255420,
+    "unique_after": 95836,
+    "accounts_after": 116289
+  },
+  "RockYou": {
+    "unique": 14344391,
+    "accounts": 32603388
+  },
+  "R": {
+    "size": 30000,
+    "distinct": 30000
+  }
+}

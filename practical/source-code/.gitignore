@@ -1,0 +1,19 @@
+# raw leaks and every file derived from them stay out of the repository
+data/raw/
+data/processed/*
+!data/processed/R.parquet
+data/cache/
+*.restore
+*.log
+hashcat.*
+__pycache__/
+.pytest_cache/
+.venv/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+# SHA-1 of leaked passwords: shared inside the team only, never published
+results/hibp_hashes.txt
+results/hibp_counts.csv

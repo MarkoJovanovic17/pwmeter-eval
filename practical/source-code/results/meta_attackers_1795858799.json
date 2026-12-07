@@ -1,0 +1,46 @@
+{
+  "A1": {
+    "candidates": 14344391,
+    "seconds": 3.188377857208252,
+    "searched": 4216,
+    "found": 5
+  },
+  "A2a": {
+    "candidates": 1104517568,
+    "seconds": 83.89432549476624,
+    "rate_per_s": 13165581.360671474,
+    "rule": "best64.rule",
+    "wordlist": "rockyou_full.txt",
+    "searched": 4216,
+    "found": 14
+  },
+  "A2b": {
+    "candidates": 9908639587,
+    "seconds": 818.8062002658844,
+    "rate_per_s": 12101324.567134991,
+    "rule": "dive.rule",
+    "wordlist": "rockyou_top1e5.txt",
+    "searched": 6149,
+    "found": 41
+  },
+  "A4": {
+    "llama3.2:3b|neutral": {
+      "list_size": 641
+    },
+    "llama3.2:3b|strong16": {
+      "list_size": 777
+    },
+    "phi4-mini:3.8b|neutral": {
+      "list_size": 615
+    },
+    "phi4-mini:3.8b|strong16": {
+      "list_size": 960
+    },
+    "qwen2.5:3b|neutral": {
+      "list_size": 93
+    },
+    "qwen2.5:3b|strong16": {
+      "list_size": 126
+    }
+  }
+}

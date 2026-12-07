@@ -1,0 +1,1566 @@
+{
+ "zxcvbn_js": "4.4.2",
+ "year": 2026,
+ "cases": [
+  {
+   "password": "Tr0ub4dour&3",
+   "score": 2,
+   "guesses_log10": 7.280077322611945
+  },
+  {
+   "password": "correcthorsebatterystaple",
+   "score": 4,
+   "guesses_log10": 14.436957851029574
+  },
+  {
+   "password": "qwertyuiop123",
+   "score": 1,
+   "guesses_log10": 4.1465621131575565
+  },
+  {
+   "password": "P@ssw0rd2026",
+   "score": 1,
+   "guesses_log10": 5.869231719730976
+  },
+  {
+   "password": "11/05/1998abc",
+   "score": 2,
+   "guesses_log10": 6.612571954065175
+  },
+  {
+   "password": "abcdefgh12345",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Lisboa2024!",
+   "score": 3,
+   "guesses_log10": 9.587262973060149
+  },
+  {
+   "password": "zxcvbnm,./",
+   "score": 1,
+   "guesses_log10": 3.5898379431474594
+  },
+  {
+   "password": "aaaaaaaaaaaa",
+   "score": 0,
+   "guesses_log10": 2.1613680022349744
+  },
+  {
+   "password": "19871987xyz",
+   "score": 1,
+   "guesses_log10": 4.351796306897023
+  },
+  {
+   "password": "iloveyou4ever",
+   "score": 1,
+   "guesses_log10": 5.686010291315285
+  },
+  {
+   "password": "1q2w3e4r5t6y",
+   "score": 1,
+   "guesses_log10": 3.131618664349125
+  },
+  {
+   "password": "zxcvbn1950",
+   "score": 1,
+   "guesses_log10": 4.271004725785696
+  },
+  {
+   "password": "Mummer!56",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "zxcvbnzxcvbnsummer",
+   "score": 1,
+   "guesses_log10": 4.41510695648807
+  },
+  {
+   "password": "Fdo9qmiWbOALxN",
+   "score": 4,
+   "guesses_log10": 13.971276312727687
+  },
+  {
+   "password": "13.1.1962princess",
+   "score": 2,
+   "guesses_log10": 7.042808543593621
+  },
+  {
+   "password": "monkey1950",
+   "score": 1,
+   "guesses_log10": 4.2455126678141495
+  },
+  {
+   "password": "Zonkey!84",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "monkeystapleprincess",
+   "score": 3,
+   "guesses_log10": 8.331358249345366
+  },
+  {
+   "password": "NbezvDp0DV",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "17.1.2002staple",
+   "score": 3,
+   "guesses_log10": 8.656306536689616
+  },
+  {
+   "password": "princess1950",
+   "score": 1,
+   "guesses_log10": 4.278021540970132
+  },
+  {
+   "password": "Pummer!88",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "princesssummermonkey",
+   "score": 3,
+   "guesses_log10": 8.005271910716306
+  },
+  {
+   "password": "gJil6m+tzA",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "5.5.1998staple",
+   "score": 3,
+   "guesses_log10": 8.691876999137657
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Staple!68",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "staplezxcvbnsummer",
+   "score": 3,
+   "guesses_log10": 8.402447557697743
+  },
+  {
+   "password": "1Fk967WCZI40Oe0J",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "25.5.1986monkey",
+   "score": 2,
+   "guesses_log10": 6.76715586608218
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Sonkey!80",
+   "score": 3,
+   "guesses_log10": 8.889867317800503
+  },
+  {
+   "password": "monkeymonkeysummer",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "He7nRUM2ub",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "1.9.1982summer",
+   "score": 2,
+   "guesses_log10": 6.948174233838174
+  },
+  {
+   "password": "zxcvbn2014",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Sxcvbn!36",
+   "score": 3,
+   "guesses_log10": 8.555663577056563
+  },
+  {
+   "password": "monkeymonkeyzxcvbn",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "BPzwVIejtJ",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "13.1.1979zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.893910384033602
+  },
+  {
+   "password": "princess1966",
+   "score": 1,
+   "guesses_log10": 4.232487866352987
+  },
+  {
+   "password": "Staple!96",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "summerstaplesummer",
+   "score": 3,
+   "guesses_log10": 8.454442870863168
+  },
+  {
+   "password": "W5lqyMQUg6",
+   "score": 3,
+   "guesses_log10": 9.679427896612118
+  },
+  {
+   "password": "1.9.2018monkey",
+   "score": 2,
+   "guesses_log10": 6.466867620354109
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Staple!0",
+   "score": 2,
+   "guesses_log10": 6.414438502482156
+  },
+  {
+   "password": "summerdragonzxcvbn",
+   "score": 3,
+   "guesses_log10": 8.005094245842763
+  },
+  {
+   "password": "RE/J2/HQBh4J",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "9.5.1994summer",
+   "score": 2,
+   "guesses_log10": 6.810054999144763
+  },
+  {
+   "password": "summer1966",
+   "score": 1,
+   "guesses_log10": 4.261976191397812
+  },
+  {
+   "password": "Zrincess!32",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "summerzxcvbnprincess",
+   "score": 3,
+   "guesses_log10": 8.006004897676002
+  },
+  {
+   "password": "KgdgXXdZ6nImOc",
+   "score": 4,
+   "guesses_log10": 13.982271233084806
+  },
+  {
+   "password": "13.5.2002zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.6025548050470695
+  },
+  {
+   "password": "princess1998",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Ztaple!4",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "monkeystaplestaple",
+   "score": 2,
+   "guesses_log10": 6.115144351793107
+  },
+  {
+   "password": "BEZgadXBsToAAEso",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "1.9.1994monkey",
+   "score": 2,
+   "guesses_log10": 6.670431409360605
+  },
+  {
+   "password": "princess1966",
+   "score": 1,
+   "guesses_log10": 4.232487866352987
+  },
+  {
+   "password": "Sxcvbn!80",
+   "score": 3,
+   "guesses_log10": 8.555663577056563
+  },
+  {
+   "password": "monkeysummerstaple",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "sXkwVuBX",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "5.1.1962zxcvbn",
+   "score": 2,
+   "guesses_log10": 7.027845195408577
+  },
+  {
+   "password": "princess2014",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Pummer!12",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "monkeyprincesszxcvbn",
+   "score": 3,
+   "guesses_log10": 8.00435964161036
+  },
+  {
+   "password": "7aeGF+BTRM",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "13.9.1958princess",
+   "score": 2,
+   "guesses_log10": 7.069114332986237
+  },
+  {
+   "password": "summer1998",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "Summer!88",
+   "score": 1,
+   "guesses_log10": 5.456366033129043
+  },
+  {
+   "password": "princessprincessprincess",
+   "score": 0,
+   "guesses_log10": 2.2576785748691846
+  },
+  {
+   "password": "h/9kU6skineDA9+a",
+   "score": 4,
+   "guesses_log10": 15.785899035494637
+  },
+  {
+   "password": "21.1.1994princess",
+   "score": 2,
+   "guesses_log10": 6.742171897860254
+  },
+  {
+   "password": "princess1998",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Ptaple!0",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "stapleprincessprincess",
+   "score": 2,
+   "guesses_log10": 6.193703271966929
+  },
+  {
+   "password": "5PD93vkK",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "17.9.1950summer",
+   "score": 2,
+   "guesses_log10": 7.185329063152206
+  },
+  {
+   "password": "zxcvbn1998",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Srincess!36",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "stapleprincessprincess",
+   "score": 2,
+   "guesses_log10": 6.193703271966929
+  },
+  {
+   "password": "uPB8AmuQCTsMsFtW",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "9.5.1978zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.903042211971259
+  },
+  {
+   "password": "winter2014",
+   "score": 1,
+   "guesses_log10": 4.456366033129043
+  },
+  {
+   "password": "Zummer!76",
+   "score": 3,
+   "guesses_log10": 8.990367273946536
+  },
+  {
+   "password": "princesszxcvbnsummer",
+   "score": 3,
+   "guesses_log10": 8.006004897676002
+  },
+  {
+   "password": "vcDMXVJ99d",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "13.9.1962princess",
+   "score": 2,
+   "guesses_log10": 7.042808543593621
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Sonkey!88",
+   "score": 3,
+   "guesses_log10": 8.889867317800503
+  },
+  {
+   "password": "staplestaplestaple",
+   "score": 1,
+   "guesses_log10": 4.287913647076033
+  },
+  {
+   "password": "Qi5w3tpwDFx5kB",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "9.9.1986summer",
+   "score": 2,
+   "guesses_log10": 6.9068304798512195
+  },
+  {
+   "password": "zxcvbn1982",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Staple!56",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "staplesummermonkey",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "keRarzcykW+c3T",
+   "score": 4,
+   "guesses_log10": 13.852968300307966
+  },
+  {
+   "password": "13.1.1982princess",
+   "score": 2,
+   "guesses_log10": 6.880260085685291
+  },
+  {
+   "password": "princess1998",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Zxcvbn!88",
+   "score": 1,
+   "guesses_log10": 5.376576957056511
+  },
+  {
+   "password": "zxcvbnstaplemonkey",
+   "score": 3,
+   "guesses_log10": 8.323428876716761
+  },
+  {
+   "password": "qg5RyIOk2Exvld",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "1.1.1982zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.865303005352334
+  },
+  {
+   "password": "zxcvbn2014",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Pxcvbn!28",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "staplesummerzxcvbn",
+   "score": 3,
+   "guesses_log10": 8.402447557697743
+  },
+  {
+   "password": "qMtxOIwoGZ8T",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "25.1.1978summer",
+   "score": 2,
+   "guesses_log10": 6.985922014539782
+  },
+  {
+   "password": "summer1966",
+   "score": 1,
+   "guesses_log10": 4.261976191397812
+  },
+  {
+   "password": "Ztaple!40",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "zxcvbnmonkeyprincess",
+   "score": 3,
+   "guesses_log10": 8.00435964161036
+  },
+  {
+   "password": "26kZGPukZG6A",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "21.9.2022princess",
+   "score": 2,
+   "guesses_log10": 6.538523465332709
+  },
+  {
+   "password": "monkey1982",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Srincess!56",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "staplesummerzxcvbn",
+   "score": 3,
+   "guesses_log10": 8.402447557697743
+  },
+  {
+   "password": "SkALfxjbPC",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "9.1.1958zxcvbn",
+   "score": 2,
+   "guesses_log10": 7.054150173283436
+  },
+  {
+   "password": "zxcvbn1982",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Mxcvbn!76",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "staplesummermonkey",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "Hq7jlNrr",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "13.5.1998princess",
+   "score": 2,
+   "guesses_log10": 6.684292271171527
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Ponkey!12",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "stapleprincessprincess",
+   "score": 2,
+   "guesses_log10": 6.193703271966929
+  },
+  {
+   "password": "XXXbWtXX",
+   "score": 2,
+   "guesses_log10": 7.000434077479318
+  },
+  {
+   "password": "13.1.2014staple",
+   "score": 3,
+   "guesses_log10": 8.577127207133117
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Ponkey!52",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "monkeyzxcvbnzxcvbn",
+   "score": 1,
+   "guesses_log10": 4.334453751150931
+  },
+  {
+   "password": "dgKEYrPsBSZ90U",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "21.1.2018staple",
+   "score": 3,
+   "guesses_log10": 8.577127207133117
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Staple!36",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "summerzxcvbnmonkey",
+   "score": 3,
+   "guesses_log10": 8.005094245842763
+  },
+  {
+   "password": "XAJ3dEJw",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "25.5.1990summer",
+   "score": 2,
+   "guesses_log10": 6.86113278656963
+  },
+  {
+   "password": "zxcvbn1950",
+   "score": 1,
+   "guesses_log10": 4.271004725785696
+  },
+  {
+   "password": "Pxcvbn!80",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "staplesummersummer",
+   "score": 2,
+   "guesses_log10": 6.260252703870242
+  },
+  {
+   "password": "1zsSHQ8g8piQzvED",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "5.1.2022staple",
+   "score": 3,
+   "guesses_log10": 8.577127207133117
+  },
+  {
+   "password": "princess2014",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Monkey!64",
+   "score": 1,
+   "guesses_log10": 5.0413926851582245
+  },
+  {
+   "password": "zxcvbnzxcvbnzxcvbn",
+   "score": 0,
+   "guesses_log10": 2.2430380486862944
+  },
+  {
+   "password": "oA0WWKpC9Q2yGf",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "25.5.2010princess",
+   "score": 2,
+   "guesses_log10": 6.538523465332709
+  },
+  {
+   "password": "zxcvbn1966",
+   "score": 1,
+   "guesses_log10": 4.22634208716363
+  },
+  {
+   "password": "Zonkey!92",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "princessstaplemonkey",
+   "score": 3,
+   "guesses_log10": 8.331358249345366
+  },
+  {
+   "password": "IRAK2L1HLI",
+   "score": 3,
+   "guesses_log10": 9.507317390492478
+  },
+  {
+   "password": "9.5.1982summer",
+   "score": 2,
+   "guesses_log10": 6.948174233838174
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Ztaple!36",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "monkeymonkeysummer",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "AN3ALiN8dC2",
+   "score": 4,
+   "guesses_log10": 10.811440943674157
+  },
+  {
+   "password": "1.9.1950summer",
+   "score": 2,
+   "guesses_log10": 7.185329063152206
+  },
+  {
+   "password": "princess1966",
+   "score": 1,
+   "guesses_log10": 4.232487866352987
+  },
+  {
+   "password": "Zrincess!92",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "princesszxcvbnzxcvbn",
+   "score": 1,
+   "guesses_log10": 4.374528394381242
+  },
+  {
+   "password": "JdsGeN/YedbDtoBs",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "1.9.2010staple",
+   "score": 3,
+   "guesses_log10": 8.577127207133117
+  },
+  {
+   "password": "princess1950",
+   "score": 1,
+   "guesses_log10": 4.278021540970132
+  },
+  {
+   "password": "Zonkey!68",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "staplezxcvbnprincess",
+   "score": 3,
+   "guesses_log10": 8.362654209537292
+  },
+  {
+   "password": "RkaL2H71qPIXmDKY",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "13.1.1982staple",
+   "score": 3,
+   "guesses_log10": 8.919543615771103
+  },
+  {
+   "password": "staple1998",
+   "score": 1,
+   "guesses_log10": 5.8173670162875935
+  },
+  {
+   "password": "Sonkey!52",
+   "score": 3,
+   "guesses_log10": 8.889867317800503
+  },
+  {
+   "password": "monkeyzxcvbnmonkey",
+   "score": 3,
+   "guesses_log10": 8.003697433719651
+  },
+  {
+   "password": "A7G3Rzn0HErac9Dq",
+   "score": 4,
+   "guesses_log10": 15.562054841561379
+  },
+  {
+   "password": "25.5.1998staple",
+   "score": 3,
+   "guesses_log10": 8.72325195739282
+  },
+  {
+   "password": "staple1950",
+   "score": 1,
+   "guesses_log10": 5.996942250743424
+  },
+  {
+   "password": "Ponkey!84",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "monkeyprincessmonkey",
+   "score": 3,
+   "guesses_log10": 8.003826598333045
+  },
+  {
+   "password": "ri+ICAfflv",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "5.2.1978zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.903042211971259
+  },
+  {
+   "password": "staple2014",
+   "score": 1,
+   "guesses_log10": 5.8173670162875935
+  },
+  {
+   "password": "Zxcvbn!68",
+   "score": 1,
+   "guesses_log10": 5.376576957056511
+  },
+  {
+   "password": "monkeystapleprincess",
+   "score": 3,
+   "guesses_log10": 8.331358249345366
+  },
+  {
+   "password": "kDNushCmuC2X",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "21.1.2018summer",
+   "score": 2,
+   "guesses_log10": 6.606338363528124
+  },
+  {
+   "password": "zxcvbn1982",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Pxcvbn!48",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "summersummerprincess",
+   "score": 1,
+   "guesses_log10": 4.423573519732735
+  },
+  {
+   "password": "EItchwkx",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "1.1.2006monkey",
+   "score": 2,
+   "guesses_log10": 6.466867620354109
+  },
+  {
+   "password": "summer1950",
+   "score": 1,
+   "guesses_log10": 4.311499565460373
+  },
+  {
+   "password": "Summer!76",
+   "score": 1,
+   "guesses_log10": 5.456366033129043
+  },
+  {
+   "password": "staplestapleprincess",
+   "score": 2,
+   "guesses_log10": 6.1865178664503775
+  },
+  {
+   "password": "IYDU9JJi",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "21.5.1970monkey",
+   "score": 2,
+   "guesses_log10": 6.91307174030925
+  },
+  {
+   "password": "summer1950",
+   "score": 1,
+   "guesses_log10": 4.311499565460373
+  },
+  {
+   "password": "Sonkey!16",
+   "score": 3,
+   "guesses_log10": 8.889867317800503
+  },
+  {
+   "password": "monkeyzxcvbnprincess",
+   "score": 3,
+   "guesses_log10": 8.00435964161036
+  },
+  {
+   "password": "UCUvq7DG",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "1.5.1974summer",
+   "score": 2,
+   "guesses_log10": 7.0206496114951005
+  },
+  {
+   "password": "monkey1998",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Mxcvbn!12",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "princessprincessmonkey",
+   "score": 1,
+   "guesses_log10": 4.342422680822206
+  },
+  {
+   "password": "RCXpyNlHJh",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "25.1.2018monkey",
+   "score": 2,
+   "guesses_log10": 6.466867620354109
+  },
+  {
+   "password": "princess1998",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Staple!68",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "princesssummermonkey",
+   "score": 3,
+   "guesses_log10": 8.005271910716306
+  },
+  {
+   "password": "waFW1iMTtk",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "1.1.1990staple",
+   "score": 3,
+   "guesses_log10": 8.691876999137657
+  },
+  {
+   "password": "staple1950",
+   "score": 1,
+   "guesses_log10": 5.996942250743424
+  },
+  {
+   "password": "Mxcvbn!68",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "monkeysummerstaple",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "+4j+JGkv5TzG",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "13.1.1970monkey",
+   "score": 2,
+   "guesses_log10": 6.91307174030925
+  },
+  {
+   "password": "staple1998",
+   "score": 1,
+   "guesses_log10": 5.8173670162875935
+  },
+  {
+   "password": "Monkey!0",
+   "score": 1,
+   "guesses_log10": 4.30102999566398
+  },
+  {
+   "password": "monkeymonkeysummer",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "LbJK/Qu1EzXLQ7",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "21.1.1978summer",
+   "score": 2,
+   "guesses_log10": 6.985922014539782
+  },
+  {
+   "password": "zxcvbn1998",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Staple!80",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "summersummerstaple",
+   "score": 2,
+   "guesses_log10": 6.260252703870242
+  },
+  {
+   "password": "jmPQV18MLw",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "13.9.2002summer",
+   "score": 2,
+   "guesses_log10": 6.68534039047088
+  },
+  {
+   "password": "princess1998",
+   "score": 1,
+   "guesses_log10": 4.201397124320451
+  },
+  {
+   "password": "Porrect!40",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "summersummerstaple",
+   "score": 2,
+   "guesses_log10": 6.260252703870242
+  },
+  {
+   "password": "TBFRcTSpb7tQPUBj",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "5.1.1994zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.727222332021331
+  },
+  {
+   "password": "summer2014",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "Mxcvbn!84",
+   "score": 3,
+   "guesses_log10": 8.330511174272539
+  },
+  {
+   "password": "princessstaplezxcvbn",
+   "score": 3,
+   "guesses_log10": 8.362654209537292
+  },
+  {
+   "password": "SWyMVeyelcoDRp",
+   "score": 4,
+   "guesses_log10": 13.681242142154813
+  },
+  {
+   "password": "17.1.1974summer",
+   "score": 2,
+   "guesses_log10": 7.0206496114951005
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Mtaple!88",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "zxcvbnmonkeyzxcvbn",
+   "score": 3,
+   "guesses_log10": 8.004212571537117
+  },
+  {
+   "password": "0cmDFkfWbEyx",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "9.9.2002zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.6025548050470695
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Srincess!52",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "princessstapleprincess",
+   "score": 3,
+   "guesses_log10": 8.37119676761438
+  },
+  {
+   "password": "zQcONE+xOqst",
+   "score": 4,
+   "guesses_log10": 11.51067903103221
+  },
+  {
+   "password": "25.5.2006zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.523590404829204
+  },
+  {
+   "password": "princess1950",
+   "score": 1,
+   "guesses_log10": 4.278021540970132
+  },
+  {
+   "password": "Staple!56",
+   "score": 2,
+   "guesses_log10": 7.412930708529594
+  },
+  {
+   "password": "zxcvbnstaplezxcvbn",
+   "score": 3,
+   "guesses_log10": 8.354238512002354
+  },
+  {
+   "password": "zwiw5lUECZhS",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "9.1.1974staple",
+   "score": 3,
+   "guesses_log10": 8.99209347878698
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Zxcvbn!72",
+   "score": 1,
+   "guesses_log10": 5.376576957056511
+  },
+  {
+   "password": "staplemonkeysummer",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "fCTp5MwlMA",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "9.5.1978staple",
+   "score": 3,
+   "guesses_log10": 8.957331741088788
+  },
+  {
+   "password": "monkey1966",
+   "score": 1,
+   "guesses_log10": 4.204119982655924
+  },
+  {
+   "password": "Sonkey!56",
+   "score": 3,
+   "guesses_log10": 8.889867317800503
+  },
+  {
+   "password": "monkeystaplesummer",
+   "score": 3,
+   "guesses_log10": 8.368968758942177
+  },
+  {
+   "password": "BrfK5JjaLcRQHVEk",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "25.1.1966staple",
+   "score": 3,
+   "guesses_log10": 9.054240795837542
+  },
+  {
+   "password": "summer1998",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "Wtaple!36",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "princessstaplemonkey",
+   "score": 3,
+   "guesses_log10": 8.331358249345366
+  },
+  {
+   "password": "YeZ8s1DK",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "17.9.2018monkey",
+   "score": 2,
+   "guesses_log10": 6.466867620354109
+  },
+  {
+   "password": "staple1966",
+   "score": 1,
+   "guesses_log10": 5.895444646977398
+  },
+  {
+   "password": "Summer!84",
+   "score": 1,
+   "guesses_log10": 5.456366033129043
+  },
+  {
+   "password": "zxcvbnprincesssummer",
+   "score": 3,
+   "guesses_log10": 8.006004897676002
+  },
+  {
+   "password": "c1My4kRY",
+   "score": 2,
+   "guesses_log10": 8.000000004342944
+  },
+  {
+   "password": "13.1.1998monkey",
+   "score": 2,
+   "guesses_log10": 6.612571954065175
+  },
+  {
+   "password": "summer2014",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "Summer!84",
+   "score": 1,
+   "guesses_log10": 5.456366033129043
+  },
+  {
+   "password": "stapleprincesssummer",
+   "score": 3,
+   "guesses_log10": 8.41155732130872
+  },
+  {
+   "password": "cIv3sEXMIWu5",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "17.5.1994staple",
+   "score": 3,
+   "guesses_log10": 8.78124287767212
+  },
+  {
+   "password": "zxcvbn1998",
+   "score": 1,
+   "guesses_log10": 4.195899652409233
+  },
+  {
+   "password": "Summer!68",
+   "score": 1,
+   "guesses_log10": 5.456366033129043
+  },
+  {
+   "password": "monkeymonkeystaple",
+   "score": 1,
+   "guesses_log10": 5.8173670162875935
+  },
+  {
+   "password": "gHENGAqJ0CiW",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "21.5.1958princess",
+   "score": 2,
+   "guesses_log10": 7.069114332986237
+  },
+  {
+   "password": "monkey1950",
+   "score": 1,
+   "guesses_log10": 4.2455126678141495
+  },
+  {
+   "password": "Princess!76",
+   "score": 1,
+   "guesses_log10": 5.390935107103378
+  },
+  {
+   "password": "zxcvbnstaplesummer",
+   "score": 3,
+   "guesses_log10": 8.402447557697743
+  },
+  {
+   "password": "mqISTK13U6",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "17.5.1966monkey",
+   "score": 2,
+   "guesses_log10": 6.94299959336604
+  },
+  {
+   "password": "princess1966",
+   "score": 1,
+   "guesses_log10": 4.232487866352987
+  },
+  {
+   "password": "Monkey!88",
+   "score": 1,
+   "guesses_log10": 5.0413926851582245
+  },
+  {
+   "password": "stapleprincessprincess",
+   "score": 2,
+   "guesses_log10": 6.193703271966929
+  },
+  {
+   "password": "ZfT/TbpMa8PyuB",
+   "score": 4,
+   "guesses_log10": 14.000000000000002
+  },
+  {
+   "password": "25.1.2006zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.523590404829204
+  },
+  {
+   "password": "staple1950",
+   "score": 1,
+   "guesses_log10": 5.996942250743424
+  },
+  {
+   "password": "Mrincess!48",
+   "score": 3,
+   "guesses_log10": 9.08320725649976
+  },
+  {
+   "password": "summersummerzxcvbn",
+   "score": 1,
+   "guesses_log10": 4.414304688128332
+  },
+  {
+   "password": "08TWBMOrmv",
+   "score": 3,
+   "guesses_log10": 10.000000000043428
+  },
+  {
+   "password": "21.1.1954monkey",
+   "score": 2,
+   "guesses_log10": 7.02209829746114
+  },
+  {
+   "password": "staple1950",
+   "score": 1,
+   "guesses_log10": 5.996942250743424
+  },
+  {
+   "password": "Sxcvbn!80",
+   "score": 3,
+   "guesses_log10": 8.555663577056563
+  },
+  {
+   "password": "zxcvbnprincesszxcvbn",
+   "score": 3,
+   "guesses_log10": 8.00496651396741
+  },
+  {
+   "password": "Odg2yQzYq",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "1.9.1966monkey",
+   "score": 2,
+   "guesses_log10": 6.94299959336604
+  },
+  {
+   "password": "summer1982",
+   "score": 1,
+   "guesses_log10": 4.227886704613673
+  },
+  {
+   "password": "Zonkey!84",
+   "score": 3,
+   "guesses_log10": 9.000000000434293
+  },
+  {
+   "password": "zxcvbnprincesssummer",
+   "score": 3,
+   "guesses_log10": 8.006004897676002
+  },
+  {
+   "password": "HdPT8mtPMyUk",
+   "score": 4,
+   "guesses_log10": 12.000000000000433
+  },
+  {
+   "password": "17.5.1994zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.727222332021331
+  },
+  {
+   "password": "monkey2014",
+   "score": 1,
+   "guesses_log10": 4.176091259055681
+  },
+  {
+   "password": "Zxcvbn!76",
+   "score": 1,
+   "guesses_log10": 5.376576957056511
+  },
+  {
+   "password": "summermonkeyprincess",
+   "score": 3,
+   "guesses_log10": 8.005271910716306
+  },
+  {
+   "password": "KEw2FGuIxp+LjBR4",
+   "score": 4,
+   "guesses_log10": 16
+  },
+  {
+   "password": "13.5.1994zxcvbn",
+   "score": 2,
+   "guesses_log10": 6.727222332021331
+  }
+ ]
+}
